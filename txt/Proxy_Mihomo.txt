@@ -1,5 +1,4 @@
 +.agentclientprotocol.com
-+.ai.azure.com
 +.ai.google.dev
 +.ai.studio
 +.aicode.googleapis.com
@@ -18,7 +17,6 @@
 +.antigravity.googleapis.com
 +.antspace.dev
 +.anythingllm.com
-+.api.together.xyz
 +.appsdowonders.com
 +.appsgenaiserver-pa.clients.google.com
 +.appsgenaiserver-pa.clients6.google.com
@@ -57,7 +55,6 @@
 +.claudestudio.com
 +.claudeusercontent.com
 +.clawhub.ai
-+.client-api.arkoselabs.com
 +.cline.bot
 +.clipdrop.co
 +.cloud.microsoft
@@ -77,8 +74,6 @@
 +.context7.com
 +.copilot-proxy.githubusercontent.com
 +.copilot-stg.com
-+.copilot-telemetry-service.githubusercontent.com
-+.copilot-telemetry.githubusercontent.com
 +.copilot-workspace.githubnext.com
 +.copilot.com
 +.copilot.microsoft.com
@@ -141,7 +136,6 @@
 +.hf.co
 +.hf.space
 +.host.livekit.cloud
-+.http-intake.logs.us5.datadoghq.com
 +.huggingface.co
 +.identrust.com
 +.intercom.io
