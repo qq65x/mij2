@@ -13032,6 +13032,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
 +.openapiservice.com
@@ -15135,6 +15136,7 @@
 +.seaporn.org
 +.search.aol.com
 +.search.com
++.searchgpt.com
 +.searchlightpictures.com
 +.searx.me
 +.seat
