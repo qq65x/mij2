@@ -14417,6 +14417,7 @@
 +.quran.com
 +.qutebrowser.org
 +.qwant.com
++.qwen.com
 +.qysg.cc
 +.qysg7.buzz
 +.qysg8.buzz
