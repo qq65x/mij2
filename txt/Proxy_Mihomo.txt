@@ -118,6 +118,7 @@
 +.featuregates.org
 +.flow.google
 +.flow.google.com
++.g.ai
 +.gateway.ai.cloudflare.com
 +.gateway.bingviz.microsoft.net
 +.gateway.bingviz.microsoftapp.net
@@ -259,6 +260,7 @@
 +.tripo3d.ai
 +.turn.livekit.cloud
 +.typesafe.ai
++.undetectable.ai
 +.vibes.ai
 +.webchannel-alkalimakersuite-pa.clients.google.com
 +.webchannel-alkalimakersuite-pa.clients6.google.com
