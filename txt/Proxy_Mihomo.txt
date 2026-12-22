@@ -36,6 +36,7 @@
 +.bing-shopping.microsoft-falcon.io
 +.bing.com
 +.bingapis.com
++.bolt.new
 +.browser-intake-datadoghq.com
 +.cerebras.ai
 +.challenges.cloudflare.com
@@ -156,6 +157,7 @@
 +.keeflys.com
 +.kimi.ai
 +.kiro.dev
++.kling.ai
 +.labs.google
 +.labs.google.com
 +.labstailwind.pa.googleapis.com
@@ -168,6 +170,9 @@
 +.login.microsoft.com
 +.login.microsoftonline.com
 +.login.windows.net
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.lpsnmedia.net
 +.m365.cloud.microsoft.com
@@ -253,6 +258,8 @@
 +.stitch.withgoogle.com
 +.stripe.com
 +.sts.windows.net
++.suno.ai
++.suno.com
 +.syntx.ai
 +.tabbit.ai
 +.talkai.info
@@ -263,6 +270,8 @@
 +.turn.livekit.cloud
 +.typesafe.ai
 +.undetectable.ai
++.v0.app
++.v0.dev
 +.vibes.ai
 +.webchannel-alkalimakersuite-pa.clients.google.com
 +.webchannel-alkalimakersuite-pa.clients6.google.com
