@@ -16117,6 +16117,7 @@
 +.steemit.com
 +.steezylist.com
 +.steganos.com
++.stel.com
 +.stepdaughter.love
 +.stepfamilyporn.com
 +.stephaniered.com
@@ -17548,6 +17549,7 @@
 +.v2.hysteria.network
 +.v2ex.co
 +.v2ex.com
++.v2ex.pro
 +.v2fly.org
 +.v2ph.com
 +.v2ray.com
@@ -19382,12 +19384,14 @@
 +.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube.co
++.youtube.co.me
 +.youtube.com
 +.youtube.com.co
 +.youtube.com.hk
 +.youtube.hk
 +.youtube.me
 +.youtube.tv
++.youtubebrandcast.com
 +.youtubecisco.com
 +.youtubeeducation.com
 +.youtubefanfest.com
@@ -19395,6 +19399,8 @@
 +.youtubego.com
 +.youtubekids.com
 +.youtubemobilesupport.com
++.youtubemusic.com
++.youtubetv.com
 +.youversion.com
 +.youversionapi.com
 +.youwin.com
