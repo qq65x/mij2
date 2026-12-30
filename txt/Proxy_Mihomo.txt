@@ -137,6 +137,7 @@
 +.generativeai.google
 +.generativelanguage.googleapis.com
 +.githubcopilot.com
++.google.ai
 +.graph.microsoft.com
 +.grazie.ai
 +.grazie.aws.intellij.net
